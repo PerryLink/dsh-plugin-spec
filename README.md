@@ -303,3 +303,8 @@ docs/assets/      README 配图（深浅双版 SVG）
 致谢与来源说明见 [NOTICE](NOTICE) 与 [CONTRIBUTING.md](CONTRIBUTING.md)。`DeepSeek Harness` 是 DeepSeek 的商标；本项目只使用 `DSH` 缩写。
 
 <p align="center"><sub>CC BY 4.0（文本）/ Apache-2.0（代码）· 非官方规范草稿，与 DeepSeek 无隶属关系。</sub></p>
+
+## 工具链与上游（事实，2026-11）
+
+- 本仓是条款文本；执行检查在 `dsh-standards`，指南在 `dsh-plugin-guide`。
+- 上游：`dsh-plugin-hub` main 已合入版本感知的 npm 元数据校验（[`4f3a560`](https://github.com/dshplugin/dsh-plugin-hub/commit/4f3a560)，2026-11-09）；范围仅安装侧 npm 元数据，不运行 ENTRY，也不构成背书。
