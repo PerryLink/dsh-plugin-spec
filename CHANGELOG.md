@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-14 — 0.1.4: sync to dsh-standards 1.6.11 / DSH 0.2.2-rc.3
+
+- Synced the three-level clause texts (`31-DS-C` C-1–C-22, `32-DS-R`, `33-DS-G`, `35`) to the canonical dsh-standards 1.6.11 release.
+- Baseline now records DSH 0.2.2-rc.3 / Cordis 4.1.0 / Node >=24.9.0; the alpha.3 notes remain as history.
+- The canonical rule source is https://github.com/PerryLink/dsh-standards; this package ships the clause text snapshot.
+
 ## 2026-11-04 — 0.2.2-alpha.3 baseline in the three-level docs
 
 - Mirror the standards update: `31`/`32`/`33` baseline notes and `35` §七 evidence gates.

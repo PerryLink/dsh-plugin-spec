@@ -3,7 +3,7 @@
 > **版本**：v2.0.0-rc.1 ｜ **日期**：2026-10-31
 > **定位**：三套规范/实践的第二套；回答“装得上之后，用户能不能装得上、配得动、用得顺、卸得净”。
 > **依据**：`94-开发建议-顺畅.md`、`87` 的 8 条用户旅程、`81` 的验收缺口。
-> **不是**：认证、排名、完整契约审计；未跑=WARN，不冒充 PASS。
+> **不是**：认证、排名、完整契约审计；未跑=`not-run`，不冒充 PASS。
 > **对外状态**：内部草案；J3/J5/J7/J8 未跑，暂不作为对外规范。
 > **当前 runtime**：fixture 上 J1/J2/J4/J6 12 PASS；10 个真实包上 **78 PASS / 4 FAIL / 2 blocked / 66 not-run**（`results/flow/real/`）；J3/J7 有 fixture 级 runtime；J5/J8 有 static preflight；J8 浏览器渲染仍 `not-run`。
 > **已知未完成**：J1–J8 的完整 runtime harness 尚未落成；`journey.mjs` 仍有 static-prep。
@@ -45,13 +45,15 @@
 | J1 | 临时 `DSH_HOME`、profile、tarball | add→dump→remove 全成功 | 需 `allowBuilds` 但有提示 | 手改 profile / remove 残留 |
 | J2 | 默认配置、开关 | 默认可用；开关后 dump 差异正确 | 需重启但已写明 | 开关无效/崩溃 |
 | J3 | `{}`、非法值、volatile 字段 | 空配置启动；非法 FAILED 带路径；0 restart | 迁移/未知键行为未写明 | 静默用默认值/崩溃 |
+
+> **适用性（2026-11-05 实测）**：J2/J3 只在插件暴露顶层 `enabled` 或配置 schema 时可判定；否则记 `not-run`，不判 fail。12 个训练插件里只有 `dsh-fast` 满足，其余 11 个按本条规定记 not-run。
 | J4 | README、日志、错误 | 5 分钟内成功；错误三要素 | 有步骤但缺错误处理 | 无 quickstart/无法启动 |
 | J5 | manifest、README | 字段闭集、README 一致、禁用词 0 | 字段缺失但 README 说明 | 冒充官方/权限不说明 |
 | J6 | 两个版本、数据 | 升级/回滚/卸载全成功 | 需手工迁移但有文档 | 数据丢失/无法回滚 |
 | J7 | 正常/缺服务/端口占用 | 三种都有可读诊断 | 只覆盖正常 | 崩溃无日志 |
 | J8 | headless/web/client off | 三态可用或明确拒绝 | 一态未测 | 宣称支持但崩溃 |
 
-**未跑=WARN，不冒充 PASS。** 每个 J 记录：命令、环境、结果、日志路径、时间。
+**未跑=`not-run`，不冒充 PASS。** 每个 J 记录：命令、环境、结果、日志路径、时间。
 
 ---
 
@@ -82,10 +84,11 @@
 
 | 状态 | 含义 |
 |---|---|
-| `flow-pass` | J1–J8 全 PASS，或 WARN 已披露且有替代路径 |
-| `flow-warn` | 至少 1 个 WARN，未跑不等于 PASS |
-| `flow-fail` | 至少 1 个 FAIL |
-| `flow-not-run` | 未跑/环境不足；不是 PASS |
+| `runtime` | 八个 journey 全部有 pass 证据 |
+| `failed` | 至少一个 journey 有可归因的 FAIL |
+| `not-run` | 没有证据，或不足八个 pass；不是 PASS |
+
+每个 journey 记 `pass` / `fail` / `not-run` / `manual`；没有 `flow-warn` 这种软通过。
 
 不设“通过率/等级”；不做市场门禁。
 
