@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 — 2026-11-14
+
+- Synced `31-DS-C` (C-11 reserved-ID table), `32-DS-R`, `33-DS-G`, and `35` to canonical dsh-standards 1.6.12.
+- Reserved-ID semantics: C-11.1 accepts reserved IDs (no FAIL), C-11.5 records NA for them, C-11.2 unchanged (FAIL surface not widened).
+- Publish workflow: added an idempotency guard for already-published versions and a `concurrency` group.
+
 ## 2026-11-14 — 0.1.4: sync to dsh-standards 1.6.11 / DSH 0.2.2-rc.3
 
 - Synced the three-level clause texts (`31-DS-C` C-1–C-22, `32-DS-R`, `33-DS-G`, `35`) to the canonical dsh-standards 1.6.11 release.
