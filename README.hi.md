@@ -54,6 +54,11 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
   <img src="docs/assets/dsh-plugin-spec-flow-v4-light.svg" width="100%" alt="dsh-plugin-spec workflow: plugin dir → --scope → dsh-plugin-verify → report → dsh-levels audit">
 </picture>
 
+![dsh-plugin-spec का असली टर्मिनल रन](docs/assets/dsh-plugin-spec-demo.gif)
+
+*इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
+
+
 ## तीन चरणों में शुरुआत
 
 1. **पाठ और चेकर प्राप्त करें**

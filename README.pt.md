@@ -54,6 +54,11 @@ Os padrões são rascunhos: ENTRY já tem uma base `recognized`, enquanto FLOW /
   <img src="docs/assets/dsh-plugin-spec-flow-v4-light.svg" width="100%" alt="dsh-plugin-spec workflow: plugin dir → --scope → dsh-plugin-verify → report → dsh-levels audit">
 </picture>
 
+![dsh-plugin-spec: execução real de terminal](docs/assets/dsh-plugin-spec-demo.gif)
+
+*Repetição animada de uma execução real deste repositório (2026-11-21).*
+
+
 ## Instalação em três passos
 
 1. **Obter o texto e o verificador**

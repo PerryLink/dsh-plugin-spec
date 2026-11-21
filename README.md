@@ -58,6 +58,11 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 ## 三步上手
 
+
+![dsh-plugin-spec 真实终端运行](docs/assets/dsh-plugin-spec-demo.gif)
+
+*本仓库真实运行的动图回放（2026-11-21）。*
+
 1. **拿到文本与检查器**
 
    ```sh

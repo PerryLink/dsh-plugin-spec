@@ -54,6 +54,11 @@ Las normas son borradores: ENTRY ya tiene una base `recognized`, mientras que FL
   <img src="docs/assets/dsh-plugin-spec-flow-v4-light.svg" width="100%" alt="dsh-plugin-spec workflow: plugin dir → --scope → dsh-plugin-verify → report → dsh-levels audit">
 </picture>
 
+![dsh-plugin-spec: ejecución real de terminal](docs/assets/dsh-plugin-spec-demo.gif)
+
+*Repetición animada de una ejecución real de este repositorio (2026-11-21).*
+
+
 ## Instalación en tres pasos
 
 1. **Obtener el texto y el verificador**

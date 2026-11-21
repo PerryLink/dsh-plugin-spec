@@ -56,6 +56,11 @@ The standards are drafts: ENTRY has a `recognized` baseline, while FLOW / BOOST 
 
 ## Three-step setup
 
+
+![dsh-plugin-spec: real terminal run](docs/assets/dsh-plugin-spec-demo.gif)
+
+*Animated replay of a real run in this repository (2026-11-21).*
+
 1. **Get the text and the checker**
 
    ```sh
