@@ -13,6 +13,10 @@
   "homepage": "https://github.com/PerryLink/dsh-plugin-spec#readme",
   "files": [
     "README.md",
+    "README.en.md",
+    "README.es.md",
+    "README.pt.md",
+    "README.hi.md",
     "LICENSE",
     "31-DS-C条款.md",
     "31-DSH-ENTRY入门规范.md",
@@ -20,6 +24,7 @@
     "32-DSH-FLOW顺畅规范.md",
     "33-DS-G条款.md",
     "33-DSH-BOOST加速实践.md",
+    "docs/assets/*",
     "35-三层开发建议与验收清单.md"
   ]
 }
