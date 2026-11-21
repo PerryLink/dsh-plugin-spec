@@ -308,3 +308,8 @@ docs/assets/      README संसाधन (हल्का/गहरा SVG �
 श्रेय और स्रोत-टिप्पणियाँ [NOTICE](NOTICE) और [CONTRIBUTING.md](CONTRIBUTING.md) में हैं। `DeepSeek Harness` DeepSeek का ट्रेडमार्क है; यह प्रोजेक्ट केवल `DSH` संक्षेप का उपयोग करता है।
 
 <p align="center"><sub>CC BY 4.0 (पाठ) / Apache-2.0 (कोड) · अनौपचारिक मानक ड्राफ़्ट, DeepSeek से कोई संबद्धता नहीं।</sub></p>
+
+## टूलचेन और अपस्ट्रीम (तथ्य, 2026-11)
+
+- यह रेपो क्लॉज़ का पाठ है; जाँचें `dsh-standards` में चलती हैं और गाइड `dsh-plugin-guide` में है।
+- अपस्ट्रीम: `dsh-plugin-hub` main में संस्करण-जागरूक npm मेटाडेटा जाँच शामिल हो गई है ([`4f3a560`](https://github.com/dshplugin/dsh-plugin-hub/commit/4f3a560), 2026-11-09); दायरा केवल इंस्टॉल-समय npm मेटाडेटा है; यह ENTRY नहीं चलाता और कोई अनुमोदन नहीं है।

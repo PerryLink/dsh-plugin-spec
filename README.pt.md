@@ -308,3 +308,8 @@ O projeto anterior `dsh-plugin-standard` (lanbaolu) é um esforço independente,
 As notas de atribuição e procedência estão em [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md). `DeepSeek Harness` é uma marca da DeepSeek; este projeto usa apenas a abreviação `DSH`.
 
 <p align="center"><sub>CC BY 4.0 (texto) / Apache-2.0 (código) · rascunho de padrões não oficial, sem vínculo com a DeepSeek.</sub></p>
+
+## Cadeia de ferramentas e upstream (fatos, 2026-11)
+
+- Este repositório é o texto das cláusulas; as verificações rodam em `dsh-standards` e o guia está em `dsh-plugin-guide`.
+- Upstream: `dsh-plugin-hub` main inclui uma verificação de metadados npm ciente da versão ([`4f3a560`](https://github.com/dshplugin/dsh-plugin-hub/commit/4f3a560), 2026-11-09); o escopo é apenas metadados npm na instalação; não executa ENTRY nem constitui aval.
