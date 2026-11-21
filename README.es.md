@@ -111,7 +111,7 @@ Para elegir la cadena de herramientas complementaria (scaffold / preflight / con
 - runtime base-only de 18 paquetes: **18/18 con JSON crudo; 10/18 G3 verificados, 8 parciales, 0 errores**; tras la puerta de host, **8 clean + 2 reject + 8 parciales**;
 - runtime de client: **15/15 `client-module-loaded`** (Chromium real); web-app **4/4 cargados**;
 - no utilizables: **0 FAIL de código de plugin; 2 rechazos de puerta de host (telemetry/verification)**;
-- verificador: **73/73 pruebas** (gobernanza / DCO / atestación / afirmaciones / verificación / cadena / deriva);
+- verificador: **107/107 pruebas** (gobernanza / DCO / atestación / afirmaciones / verificación / cadena / deriva);
 - J1: **6 PASS + 1 WARN**; LEV-3: volatile **0/20** frente a control **20/20** remount; LEV-6: prefijo estable **100%** frente a volátil **0%**; LEV-7: **8.24×** (sintético, no una línea base de producción).
 
 ## Configuración y parámetros

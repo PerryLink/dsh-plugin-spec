@@ -111,7 +111,7 @@ For the companion toolchain choices (scaffold / preflight / host contract / inst
 - 18-package base-only runtime: **18/18 have raw JSON; 10/18 G3 verified, 8 partial, 0 error**; after the host gate, **8 clean + 2 reject + 8 partial**;
 - client runtime: **15/15 `client-module-loaded`** (real Chromium); web-app **4/4 loaded**;
 - unusable: **0 plugin code FAIL; 2 host-gate reject (telemetry/verification)**;
-- checker: **73/73 tests** (governance / DCO / attestation / claims / verification / chain / drift);
+- checker: **107/107 tests** (governance / DCO / attestation / claims / verification / chain / drift);
 - J1: **6 PASS + 1 WARN**; LEV-3: volatile **0/20** vs control **20/20** remount; LEV-6: stable prefix **100%** vs volatile **0%**; LEV-7: **8.24×** (synthetic, not a production baseline).
 
 ## Configuration and flags
