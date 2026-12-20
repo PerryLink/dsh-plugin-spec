@@ -1,5 +1,10 @@
 # Changelog
 
+
+## 0.1.6 - 2026-12-20
+
+- Add v2 modules, tests and main-entry wiring.
+
 ## 0.1.5 — 2026-11-14
 
 - Synced `31-DS-C` (C-11 reserved-ID table), `32-DS-R`, `33-DS-G`, and `35` to canonical dsh-standards 1.6.12.
