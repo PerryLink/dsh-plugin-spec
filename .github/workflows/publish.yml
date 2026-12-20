@@ -21,7 +21,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          registry-url: 'https://registry.npmjs.org'
       - name: Skip an already-published version
         id: published
         run: |
@@ -36,5 +35,3 @@ jobs:
       - name: Publish with provenance
         if: steps.published.outputs.already != 'true'
         run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
