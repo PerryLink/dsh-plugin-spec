@@ -9,7 +9,7 @@
 
 # dsh-plugin-spec
 
-> **规范收敛提示**：最新条款与可执行检查器均以权威仓库 **`dsh-standards`**（`PerryLink/dsh-standards`）为准，统一开发命令入口已收敛至 **`dsh-dev`**（`PerryLink/dsh-dev`）。本包仅保留历史条款快照（不执行 `npm unpublish`）。
+> **规范收敛提示**：最新条款与可执行检查器均以权威仓库 **`dsh-standards`**（`PerryLink/dsh-standards`）为准；统一开发命令入口正在向 **`dshdev`**（`PerryLink/dshdev`）迁移（当前已可用 `npx dshdev preflight`）。本包仅保留历史条款快照（不执行 `npm unpublish`）。
 
 **把 DSH 插件规范变成可执行的检查——条款与检查器同仓，读完即可对插件目录出报告。**
 
