@@ -9,6 +9,8 @@
 
 # dsh-plugin-spec
 
+> **规范收敛提示**：最新条款与可执行检查器均以权威仓库 **`dsh-standards`**（`PerryLink/dsh-standards`）为准，统一开发命令入口已收敛至 **`dsh-dev`**（`PerryLink/dsh-dev`）。本包仅保留历史条款快照（不执行 `npm unpublish`）。
+
 **把 DSH 插件规范变成可执行的检查——条款与检查器同仓，读完即可对插件目录出报告。**
 
 DSH 插件三层规范（ENTRY / FLOW / BOOST）的规则源：条款文本、评分方案、证据链与治理记录都在这里，外加一个零依赖的只读检查器。
