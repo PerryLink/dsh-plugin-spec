@@ -39,6 +39,10 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 <sub>非官方、非认证、非安全审计；与 DeepSeek 无隶属关系。唯一仓库：<https://github.com/PerryLink/dsh-plugin-spec>（Gitee 为镜像）。复制或修改本仓文本必须附 Change Notice，见 [MODIFICATION-POLICY.md](MODIFICATION-POLICY.md)。</sub>
 
+<!-- automd:npm-downloads -->
+> npm 累计下载量：**2,182**（2026-11-02 至 2026-12-21，[官方 API 核验](https://api.npmjs.org/downloads/point/2026-11-02:2026-12-21/dsh-plugin-spec)；npm 官方口径，含 CI/镜像/爬虫）
+<!-- /automd:npm-downloads -->
+
 ## 它是什么
 
 本仓是 DSH 插件三层规范的规则源：**DSH-ENTRY 入门**（能不能装、能不能被识别）、**DSH-FLOW 顺畅**（J1–J8 旅程顺不顺）、**DSH-BOOST 加速**（LEV-1–8 实践有没有实测收益）。31/32/33 三份条款、评分方案、证据链与治理记录都在这里。
@@ -294,7 +298,7 @@ docs/assets/      README 配图（深浅双版 SVG）
 
 ## 家族与致谢
 
-本项目由 [PerryLink](https://github.com/PerryLink) 维护，是 DeepSeek Harness 插件家族的**规范规则源**：执行层面的总入口是 [dsh-standards](https://github.com/PerryLink/dsh-standards)，叙述性指南是 [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide)，工具链见 [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools)。
+本项目由 [PerryLink](https://github.com/PerryLink) 维护，是 DeepSeek Harness 插件家族的**规范规则源**：执行层面的总入口是 [dsh-standards](https://github.com/PerryLink/dsh-standards)，叙述性指南是 [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide)，工具链见 [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive)。
 
 如果这套条款或检查器帮到了你，**给个 star**——它不解锁任何功能，但会让下一个人更容易找到它。
 

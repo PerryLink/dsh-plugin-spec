@@ -35,6 +35,10 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 <sub>No oficial, no es una certificación ni una auditoría de seguridad; sin relación con DeepSeek. Repositorio canónico: <https://github.com/PerryLink/dsh-plugin-spec> (Gitee es un espejo). Copiar o modificar el texto de este repositorio exige un Change Notice; véase [MODIFICATION-POLICY.md](MODIFICATION-POLICY.md).</sub>
 
+<!-- automd:npm-downloads -->
+> Descargas acumuladas en npm: **2,182** (2026-11-02 a 2026-12-21, [API oficial](https://api.npmjs.org/downloads/point/2026-11-02:2026-12-21/dsh-plugin-spec); conteo bruto de npm incl. CI/espejos/bots)
+<!-- /automd:npm-downloads -->
+
 ## Qué es
 
 Este repositorio es la fuente de reglas de las tres capas de plugins de DSH: **DSH-ENTRY** (¿se puede instalar y reconocer?), **DSH-FLOW** (¿los recorridos J1–J8 fluyen sin fricción?) y **DSH-BOOST** (¿las prácticas LEV-1–8 tienen ganancias medidas?). Los tres documentos de cláusulas (31/32/33), el esquema de puntuación, la cadena de evidencia y los registros de gobernanza viven aquí.
@@ -290,7 +294,7 @@ Los recursos se generan programáticamente con `scripts/gen-readme-assets.py` (P
 
 ## Familia y agradecimientos
 
-Este proyecto lo mantiene [PerryLink](https://github.com/PerryLink) y es la **fuente de reglas** de la familia de plugins de DeepSeek Harness: el proyecto paraguas de ejecución es [dsh-standards](https://github.com/PerryLink/dsh-standards), la guía en prosa es [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) y la cadena de herramientas es [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools).
+Este proyecto lo mantiene [PerryLink](https://github.com/PerryLink) y es la **fuente de reglas** de la familia de plugins de DeepSeek Harness: el proyecto paraguas de ejecución es [dsh-standards](https://github.com/PerryLink/dsh-standards), la guía en prosa es [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) y la cadena de herramientas es [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive).
 
 Si estas cláusulas o el verificador te ayudaron, **dale una estrella**: no desbloquea nada, pero ayuda a que la siguiente persona lo encuentre.
 

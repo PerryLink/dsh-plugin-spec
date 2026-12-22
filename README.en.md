@@ -35,6 +35,10 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 <sub>Unofficial, not a certification, not a security audit; not affiliated with DeepSeek. Canonical repository: <https://github.com/PerryLink/dsh-plugin-spec> (Gitee is a mirror). Copying or modifying this repository's text requires a Change Notice; see [MODIFICATION-POLICY.md](MODIFICATION-POLICY.md).</sub>
 
+<!-- automd:npm-downloads -->
+> npm total downloads: **2,182** (2026-11-02 to 2026-12-21, [official API](https://api.npmjs.org/downloads/point/2026-11-02:2026-12-21/dsh-plugin-spec); raw npm count incl. CI/mirrors/bots)
+<!-- /automd:npm-downloads -->
+
 ## What it is
 
 This repository is the rule source for the three DSH plugin layers: **DSH-ENTRY** (can it be installed and recognized), **DSH-FLOW** (do the J1–J8 journeys go smoothly), and **DSH-BOOST** (do the LEV-1–8 practices have measured gains). The three clause documents (31/32/33), the scoring scheme, the evidence chain, and the governance records all live here.
@@ -290,7 +294,7 @@ Assets are generated programmatically by `scripts/gen-readme-assets.py` (Python 
 
 ## Family and acknowledgements
 
-This project is maintained by [PerryLink](https://github.com/PerryLink) and is the **rule source** of the DeepSeek Harness plugin family: the execution umbrella is [dsh-standards](https://github.com/PerryLink/dsh-standards), the prose guide is [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide), and the toolchain is [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools).
+This project is maintained by [PerryLink](https://github.com/PerryLink) and is the **rule source** of the DeepSeek Harness plugin family: the execution umbrella is [dsh-standards](https://github.com/PerryLink/dsh-standards), the prose guide is [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide), and the toolchain is [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive).
 
 If these clauses or the checker helped you, **give it a star** — it unlocks nothing, but it helps the next person find it.
 

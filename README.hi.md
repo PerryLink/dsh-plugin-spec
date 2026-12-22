@@ -35,6 +35,10 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 <sub>अनौपचारिक, प्रमाणन या सुरक्षा ऑडिट नहीं; DeepSeek से कोई संबद्धता नहीं। एकमात्र रेपो: <https://github.com/PerryLink/dsh-plugin-spec> (Gitee मिरर है)। इस रेपो का पाठ कॉपी या बदलने पर Change Notice आवश्यक है; देखें [MODIFICATION-POLICY.md](MODIFICATION-POLICY.md)।</sub>
 
+<!-- automd:npm-downloads -->
+> npm कुल डाउनलोड: **2,182** (2026-11-02 से 2026-12-21, [आधिकारिक API](https://api.npmjs.org/downloads/point/2026-11-02:2026-12-21/dsh-plugin-spec); npm आधिकारिक गणना, CI/मिरर/बॉट सहित)
+<!-- /automd:npm-downloads -->
+
 ## यह क्या है
 
 यह रेपो DSH प्लगइन की तीन परतों का नियम-स्रोत है: **DSH-ENTRY** (इंस्टॉल और पहचान हो सकती है या नहीं), **DSH-FLOW** (J1–J8 यात्राएँ बिना अटकाव के चलती हैं या नहीं) और **DSH-BOOST** (LEV-1–8 प्रथाओं का मापा गया लाभ है या नहीं)। तीन क्लॉज़ दस्तावेज़ (31/32/33), स्कोरिंग योजना, साक्ष्य-श्रृंखला और शासन-रिकॉर्ड यहाँ साथ रहते हैं।
@@ -290,7 +294,7 @@ docs/assets/      README संसाधन (हल्का/गहरा SVG �
 
 ## परिवार और आभार
 
-यह प्रोजेक्ट [PerryLink](https://github.com/PerryLink) द्वारा अनुरक्षित है और DeepSeek Harness प्लगइन परिवार का **नियम-स्रोत** है: निष्पादन का छत्र [dsh-standards](https://github.com/PerryLink/dsh-standards) है, गद्य मार्गदर्शिका [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) है, और टूलचेन [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools) है।
+यह प्रोजेक्ट [PerryLink](https://github.com/PerryLink) द्वारा अनुरक्षित है और DeepSeek Harness प्लगइन परिवार का **नियम-स्रोत** है: निष्पादन का छत्र [dsh-standards](https://github.com/PerryLink/dsh-standards) है, गद्य मार्गदर्शिका [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) है, और टूलचेन [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive) है।
 
 अगर इन क्लॉज़ या चेकर से आपको मदद मिली, तो **स्टार दें** — इससे कोई सुविधा नहीं खुलती, पर अगले व्यक्ति को इसे खोजने में मदद मिलती है।
 

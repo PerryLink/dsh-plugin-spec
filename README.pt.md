@@ -35,6 +35,10 @@ node dsh-plugin-spec/40-checker/bin/dsh-plugin-verify.mjs --help
 
 <sub>Não oficial, não é certificação nem auditoria de segurança; sem vínculo com a DeepSeek. Repositório canônico: <https://github.com/PerryLink/dsh-plugin-spec> (o Gitee é um espelho). Copiar ou modificar o texto deste repositório exige um Change Notice; consulte [MODIFICATION-POLICY.md](MODIFICATION-POLICY.md).</sub>
 
+<!-- automd:npm-downloads -->
+> Downloads acumulados no npm: **2,182** (2026-11-02 a 2026-12-21, [API oficial](https://api.npmjs.org/downloads/point/2026-11-02:2026-12-21/dsh-plugin-spec); contagem bruta do npm incl. CI/espelhos/bots)
+<!-- /automd:npm-downloads -->
+
 ## O que é
 
 Este repositório é a fonte de regras das três camadas de plugins do DSH: **DSH-ENTRY** (dá para instalar e reconhecer?), **DSH-FLOW** (as jornadas J1–J8 fluem sem atrito?) e **DSH-BOOST** (as práticas LEV-1–8 têm ganhos medidos?). Os três documentos de cláusulas (31/32/33), o esquema de pontuação, a cadeia de evidências e os registros de governança ficam aqui.
@@ -290,7 +294,7 @@ Os recursos são gerados programaticamente por `scripts/gen-readme-assets.py` (P
 
 ## Família e agradecimentos
 
-Este projeto é mantido por [PerryLink](https://github.com/PerryLink) e é a **fonte de regras** da família de plugins do DeepSeek Harness: o projeto guarda-chuva de execução é o [dsh-standards](https://github.com/PerryLink/dsh-standards), o guia em prosa é o [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) e a cadeia de ferramentas é o [dsh-plugin-devtools](https://github.com/PerryLink/dsh-plugin-devtools).
+Este projeto é mantido por [PerryLink](https://github.com/PerryLink) e é a **fonte de regras** da família de plugins do DeepSeek Harness: o projeto guarda-chuva de execução é o [dsh-standards](https://github.com/PerryLink/dsh-standards), o guia em prosa é o [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) e a cadeia de ferramentas é o [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive).
 
 Se estas cláusulas ou o verificador ajudaram você, **deixe uma estrela** — não desbloqueia nada, mas ajuda a próxima pessoa a encontrá-lo.
 
