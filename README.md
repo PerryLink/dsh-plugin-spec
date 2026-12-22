@@ -1,4 +1,4 @@
-> **0.1.7 (2026-11-14):** clause text synced to canonical [`dsh-standards`](https://github.com/PerryLink/dsh-standards) 1.6.12, targeting DSH `0.2.2-rc.3`. The executable checker and latest clauses live in the canonical repo; this package ships the clause snapshot.
+> **0.1.8 (2026-11-14):** clause text synced to canonical [`dsh-standards`](https://github.com/PerryLink/dsh-standards) 1.6.12, targeting DSH `0.2.2-rc.3`. The executable checker and latest clauses live in the canonical repo; this package ships the clause snapshot.
 
 <div align="center">
 
